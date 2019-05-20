@@ -1,5 +1,3 @@
-# Trunk
-
 ## Description
 This package contains the Trunk soft robots made by the Defrost team. It was designed using the STLIB guidelines. 
 
