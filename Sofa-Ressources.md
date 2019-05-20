@@ -28,6 +28,13 @@
 
 [Liver](https://github.com/SofaDefrost/SPM/wiki/Package:-Liver)
 </td>
+
+<td>
+<img src="https://github.com/SofaDefrost/ServoMotors/raw/master/docs/images/s90servo.gif" height="128"/>
+
+[DemosSTC7](https://github.com/SofaDefrost/SPM/wiki/Package:-DemosSTC7)
+</td>
+
 </tr>
 
 </table>
