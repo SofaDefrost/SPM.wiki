@@ -4,8 +4,7 @@
 <tr>
 <td>
 <img src="https://github.com/SofaDefrost/ServoMotors/raw/master/docs/images/s90servo.gif" height="128"/>
-
-[Install ServoMotors](https://github.com/SofaDefrost/ServoMotors?installSofaPlugin=ServoMotors)
+[ServoMotors](https://github.com/SofaDefrost/ServoMotors?installSofaPlugin=ServoMotors)
 </td>
 
 </tr>
