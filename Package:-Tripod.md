@@ -1,5 +1,3 @@
-# Tripod
-
 ## Description
 This package contains the Tripod soft robots made by the Defrost team. It was designed using the STLIB guidelines. 
 
