@@ -10,12 +10,9 @@ well as rendering and collision details.
 <table>
 <tr>
 <td>
-<img src="https://github.com/damienmarchal/live/raw/master/docs/images/liver.gif" height="128"/>
+<img src="https://github.com/damienmarchal/live/raw/master/docs/images/simu.png" height="128"/>
 </td>
 
-<td>
-<img src="https://github.com/damienmarchal/liver/raw/master/docs/images/mechanical.gif" height="128"/>
-</td>
 </tr>
 </table>
 
