@@ -25,7 +25,7 @@
 
 <tr>
 <td>
-<img src="https://github.com/damienmarchal/liver/raw/master/docs/images/liver.gif" height="128"/>
+<img src="https://github.com/damienmarchal/liver/raw/master/docs/images/simu.png" height="128"/>
 
 [Liver](https://github.com/SofaDefrost/SPM/wiki/Package:-Liver)
 </td>
