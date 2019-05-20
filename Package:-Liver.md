@@ -1,6 +1,6 @@
 # Liver
 
-## Description 
+## Description 
 This package contains a Sofa model for a Liver. The model contains a complete mechanical model as 
 well as rendering and collision details. 
 
