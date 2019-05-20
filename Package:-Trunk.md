@@ -1,20 +1,19 @@
-# ServoMotors
+# Trunk
 
 ## Description
-This package contains the Tripod soft robots made by the Defrost team. It was designed using the STLIB guidelines. 
+This package contains the Trunk soft robots made by the Defrost team. It was designed using the STLIB guidelines. 
 
-[Install](https://github.com/SofaDefrost/ServoMotors?installSofaPlugin=Tripod)
+[Install](https://github.com/damienmarchal/Trunk/?installSofaPlugin=Trunk)
 
 ## Content
 <table>
 <tr>
 <td>
-<img src="https://github.com/damienmarchal/Trunk/raw/master/docs/images/tripod.gif" height="128"/>
+<img src="https://github.com/damienmarchal/Trunk/raw/master/docs/images/trunk.gif" height="128"/>
+
+Trunk.
 </td>
 
-<td>
-<img src="https://github.com/damienmarchal/Trunk/raw/master/docs/images/actuatedarm.gif" height="128"/>
-</td>
 </tr>
 </table>
 
