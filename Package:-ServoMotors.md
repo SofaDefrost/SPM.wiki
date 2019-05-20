@@ -1,5 +1,3 @@
-# ServoMotors
-
 ## Description
 This package contains servo motors used in Soft-Robotics. It was designed using the STLIB guidelines. 
 
