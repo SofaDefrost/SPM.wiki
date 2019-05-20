@@ -2,40 +2,35 @@
 
 <table>
 <tr>
-<td>
-<td>
 
+<td>
 <img src="https://github.com/SofaDefrost/ServoMotors/raw/master/docs/images/s90servo.gif" height="128"/>
 
 [ServoMotors](https://github.com/SofaDefrost/SPM/wiki/Package:-ServoMotors)
-
 </td>
-<td>
 
+<td>
 <img src="https://github.com/damienmarchal/Tripod/raw/master/docs/images/tripod.gif" height="128"/>
 
 [Tripod](https://github.com/SofaDefrost/SPM/wiki/Package:-Tripod)
-
 </td>
-<td>
 
+<td>
 <img src="https://github.com/damienmarchal/Trunk/raw/master/docs/images/trunk.gif" height="128"/>
 
 [Trunk](https://github.com/SofaDefrost/SPM/wiki/Package:-Trunk)
 
 </td>
-
 </tr>
 
 <tr>
 <td>
-
 <img src="https://github.com/damienmarchal/liver/raw/master/docs/images/liver.gif" height="128"/>
 
 [Liver](https://github.com/SofaDefrost/SPM/wiki/Package:-Liver)
-
 </td>
 </tr>
+
 </table>
 
 # Plugins 
